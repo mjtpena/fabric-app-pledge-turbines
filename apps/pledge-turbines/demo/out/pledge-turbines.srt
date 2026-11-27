@@ -1,0 +1,107 @@
+1
+00:00:03,203 --> 00:00:06,835
+At blue hour, twenty-eight sustainability pledges stand
+
+2
+00:00:06,835 --> 00:00:09,543
+as wind turbines across four team ridges.
+
+3
+00:00:09,993 --> 00:00:13,769
+Tall towers mark the biggest annual baselines, and rotor
+
+4
+00:00:13,769 --> 00:00:16,803
+speed shows who is ahead of their glide path.
+
+5
+00:00:18,034 --> 00:00:20,886
+Every pledge is measured in kilograms of
+
+6
+00:00:20,886 --> 00:00:24,024
+CO2 equivalent against a real annual budget.
+
+7
+00:00:24,474 --> 00:00:28,149
+Switching to the Category lens separates commuting,
+
+8
+00:00:28,149 --> 00:00:31,464
+travel, home energy, cloud compute, and meals.
+
+9
+00:00:31,914 --> 00:00:35,844
+The Baseline lens highlights where the largest reduction potential sits.
+
+10
+00:00:36,648 --> 00:00:40,263
+The Today panel flags pledges falling more than fifteen
+
+11
+00:00:40,263 --> 00:00:43,878
+percent behind pace, quiet pledges, and factor updates.
+
+12
+00:00:44,328 --> 00:00:49,718
+Selecting an item flies straight to that turbine and opens its glide-path inspector.
+
+13
+00:00:50,525 --> 00:00:53,901
+As Sustainability lead you see the whole farm, or
+
+14
+00:00:53,901 --> 00:00:57,415
+switch to Pledger view to focus on personal alerts.
+
+15
+00:00:57,865 --> 00:00:59,757
+And the List toggle shows the exact
+
+16
+00:00:59,757 --> 00:01:02,405
+same twenty-eight pledges in an accessible table.
+
+17
+00:01:03,218 --> 00:01:06,095
+In the Anemometer, a pledger logs a
+
+18
+00:01:06,095 --> 00:01:09,218
+commute or shared carpool in two taps.
+
+19
+00:01:09,668 --> 00:01:13,022
+Each reading uses the emission factor valid on that
+
+20
+00:01:13,022 --> 00:01:16,178
+exact date and splits shared trips by occupants.
+
+21
+00:01:16,992 --> 00:01:20,048
+The Factor book stores versioned emission factors
+
+22
+00:01:20,048 --> 00:01:22,792
+so mid-year updates never rewrite past logs.
+
+23
+00:01:23,242 --> 00:01:27,462
+Any pledge spanning a factor change is flagged clearly for review.
+
+24
+00:01:28,267 --> 00:01:31,981
+The Yield report rolls up team totals without double-counting
+
+25
+00:01:31,981 --> 00:01:35,207
+carpools and caps offsets at ten percent of baseline.
+
+26
+00:01:35,657 --> 00:01:39,019
+Built on Microsoft Fabric Apps, Pledge Turbines turns
+
+27
+00:01:39,019 --> 00:01:42,317
+vague climate promises into measurable daily action.
